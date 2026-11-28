@@ -544,8 +544,19 @@ if [ -f banner ]; then
   ui_print " " " ";
 fi;
 
+# Center branding while preserving recovery whitespace.
+ui_print_center() {
+  local line="$1" pad prefix='';
+  line=${line#\"};
+  line=${line%\"};
+  pad=$(( (40 - ${#line}) / 2 ));
+  [ "$pad" -ge 0 ] || pad=0;
+  $BOOTMODE || [ -e /twres ] || prefix='| ';
+  ui_print "$(printf '%s%*s%s' "$prefix" "$pad" '' "$line")";
+}
+
 KERNEL_STRING="$(file_getprop anykernel.sh kernel.string)";
-ui_print "$KERNEL_STRING";
+ui_print_center "$KERNEL_STRING";
 if [ -f version ]; then
   ui_print " ";
   ui_printfile version;
@@ -553,7 +564,7 @@ if [ -f version ]; then
 fi;
 ui_print " ";
 ui_print " ";
-ui_print "Bifrost installer heritage: xevan © 2025";
+ui_print_center "Bifrost heritage: xevan (C) 2025";
 ui_print " ";
 ui_print " ";
 grep -oE 'AK_BASE.*' META-INF/com/google/android/updater-script >&2;
