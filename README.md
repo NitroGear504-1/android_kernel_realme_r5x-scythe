@@ -50,7 +50,11 @@ The M7 branch changes branding and release tooling, not the functional kernel co
 
 [Stormbreaker r5x v1.0 — stable baseline](https://github.com/NitroGear504-1/android_kernel_realme_r5x-scythe/releases/tag/v1.0-r5x)
 
-The first Scythe-branded development build is not yet device-validated. Use the stable baseline for recovery and keep its checksum and package available.
+The first Scythe-branded development build (`a323c8dcd849`) successfully booted on RMX1911 and passed all eight hardware compatibility tests. Memory and system optimization settings were verified.
+
+The refined installer build (`e1cb7d37d868`) passed CI, configuration comparison, and package integrity verification. Device testing of this exact binary and visual recovery banner confirmation remain pending.
+
+Stormbreaker v1.0 remains the known-good stable recovery baseline.
 
 For a compatible RMX1911 configuration, back up important data and the current boot image, verify the downloaded ZIP against its SHA-256 sidecar, install via compatible custom recovery, and reboot. No data wipe is required. If a build fails to boot, use the known-good backup or the verified baseline in recovery. Do not flash on unverified devices.
 
