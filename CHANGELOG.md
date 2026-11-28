@@ -29,3 +29,13 @@ Build and on-device validation of the rebranded kernel are pending.
 - M1–M2: MGLRU integration and activation, PSI and zstd support.
 
 The stable baseline is not evidence of measured performance gains over stock; controlled benchmarking remains planned.
+
+## M8 - Compatibility and Reliability Audit
+
+- Validated Magisk 31.1 on Android 16.
+- Confirmed root functionality and enforcing SELinux.
+- Audited kernel configuration and AnyKernel3 integration.
+- Investigated the Qualcomm IPA v3 watchdog warning.
+- Documented pending cellular network validation.
+- Preserved existing functional kernel configuration.
+- No speculative driver or compatibility changes.
