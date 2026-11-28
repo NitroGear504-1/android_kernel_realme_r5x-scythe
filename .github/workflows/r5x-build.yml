@@ -7,6 +7,7 @@ on:
       - '16.0-mem-opt-m5'
       - '16.0-mem-opt-m6'
       - '16.0-mem-opt-m7'
+      - '16.0-mem-opt-m9'
 
 permissions:
   contents: read
