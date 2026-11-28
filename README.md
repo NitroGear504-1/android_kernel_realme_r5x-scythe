@@ -48,7 +48,7 @@ The M7 branch changes branding and release tooling, not the functional kernel co
 
 ## Downloads and installation
 
-[Stormbreaker r5x v1.0 — stable baseline](https://github.com/NitroGear504-1/android_kernel_realme_r5x/releases/tag/v1.0-r5x)
+[Stormbreaker r5x v1.0 — stable baseline](https://github.com/NitroGear504-1/android_kernel_realme_r5x-scythe/releases/tag/v1.0-r5x)
 
 The first Scythe-branded development build is not yet device-validated. Use the stable baseline for recovery and keep its checksum and package available.
 
